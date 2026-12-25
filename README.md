@@ -28,7 +28,7 @@
 | ------- | ------------ | ---------- | ------ |
 | CareerPilot AI | AI career assistant and learning platform | Next.js, TypeScript, Tailwind CSS, shadcn/ui, Azure | In development (private) |
 | PubFlow | Team operations app with 5 user roles, designed for a 100+ person team | Next.js, NestJS, Prisma, PostgreSQL | In development (private) |
-| [Portfolio](https://github.com/Ranjithkumar-Software-Engineering/portfolio) | Responsive, accessible, animated personal site | React, JavaScript, CSS animation | [Live](https://ranjithkumar.duckdns.org/) |
+| [Portfolio](https://github.com/mranjithkumar-dev/portfolio) | Responsive, accessible, animated personal site | React, JavaScript, CSS animation | [Live](https://ranjithkumar.duckdns.org/) |
 
 ### 💼 Journey so far
 
